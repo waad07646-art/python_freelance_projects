@@ -4,26 +4,20 @@
 This project analyzes sales data using Python and Pandas.
 
 ## Features
-- Read sales data from CSV file.
+- Read sales data from CSV files.
 - Calculate total sales.
 - Calculate total quantity sold.
 - Analyze sales by product.
 - Analyze sales by city.
-- Identify the best-selling product.
-- Identify the city with the highest sales.
-- Export reports to CSV files.
+- Identify the best-selling product and city.
 
 ## Technologies Used
 - Python
 - Pandas
 
-## Files
-- sales.csv
-- sales_analysis.py
-- product_sales_report.csv
-- city_sales_report.csv
-
 ## How to Run
-Run the following command:
+1. Install Pandas:
+   pip install pandas
 
-python sales_analysis.py
+2. Run the script:
+   python sales_analysis.py  
