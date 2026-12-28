@@ -1,29 +1,32 @@
-# Sales Data Analysis
+# Python Freelance Projects
 
-## Project Description
-This project analyzes sales data using Python and Pandas.
+A collection of Python projects using Python and Pandas.
 
-## Features
-- Read sales data from CSV file.
-- Calculate total sales.
-- Calculate total quantity sold.
-- Analyze sales by product.
-- Analyze sales by city.
-- Identify the best-selling product.
-- Identify the city with the highest sales.
-- Export reports to CSV files.
+## Project 1: CSV Data Cleaner
+
+A Python tool that cleans CSV files.
+
+**Features:**
+- Removes duplicate rows.
+- Removes completely empty rows.
+- Cleans column names.
+- Saves cleaned data into a new CSV file.
+
+## Project 2: Sales Data Analysis
+
+A Python project that analyzes sales data.
+
+**Features:**
+- Calculates total sales.
+- Calculates total quantity sold.
+- Analyzes sales by product.
+- Analyzes sales by city.
+- Identifies the best-selling product and city.
+- Exports reports to CSV files.
 
 ## Technologies Used
 - Python
 - Pandas
 
-## Files
-- sales.csv
-- sales_analysis.py
-- product_sales_report.csv
-- city_sales_report.csv
-
-## How to Run
-Run the following command:
-
-python sales_analysis.py
+## About
+These projects demonstrate practical Python skills in data cleaning and data analysis.
