@@ -1,32 +1,26 @@
-# Python Freelance Projects
+# Excel Sales Report Automation
 
-A collection of Python projects using Python and Pandas.
+## Project Description
+This project uses Python and Pandas to analyze sales data and automatically generate a sales report.
 
-## Project 1: CSV Data Cleaner
-
-A Python tool that cleans CSV files.
-
-**Features:**
-- Removes duplicate rows.
-- Removes completely empty rows.
-- Cleans column names.
-- Saves cleaned data into a new CSV file.
-
-## Project 2: Sales Data Analysis
-
-A Python project that analyzes sales data.
-
-**Features:**
-- Calculates total sales.
-- Calculates total quantity sold.
-- Analyzes sales by product.
-- Analyzes sales by city.
-- Identifies the best-selling product and city.
-- Exports reports to CSV files.
+## Features
+- Reads sales data from a CSV file.
+- Calculates total sales for each product.
+- Sorts products by total sales.
+- Generates a sales report automatically.
+- Saves the report as a CSV file.
 
 ## Technologies Used
 - Python
 - Pandas
 
-## About
-These projects demonstrate practical Python skills in data cleaning and data analysis.
+## Project Files
+- `excel_report.py`: Main Python script.
+- `sales.csv`: Sales data.
+- `sales_report.csv`: Generated sales report.
+
+## How to Run
+1. Install Pandas:
+   `pip install pandas`
+2. Run the script:
+   `python excel_report.py`
